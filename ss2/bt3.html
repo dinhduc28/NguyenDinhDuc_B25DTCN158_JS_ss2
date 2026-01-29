@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+//     Viết chương trình JavaScript có chức năng quản lý sách theo thể loại trong thư viện. Cụ thể:
+// Khai báo các biến để lưu trữ thông tin về sách, bao gồm: tên sách, thể loại sách, và tình trạng sách (có sẵn hay đã mượn).
+// Lấy dữ liệu về sách từ người dùng thông qua phương thức prompt().
+// Kiểm tra và phân loại sách theo thể loại, sau đó in thông báo thích hợp:
+// Nếu thể loại sách là "Khoa học" hoặc "Lịch sử", kiểm tra xem sách có còn sẵn trong thư viện không:
+// Nếu có, in ra "Sách này có sẵn trong thư viện".
+// Nếu không, in ra "Sách đã được mượn".
+// Nếu thể loại là "Văn học" hoặc "Truyện", in ra thông báo "Sách này có thể đọc giải trí".
+// Nhập thông tin sách từ người dùng
+let bookName = prompt("Nhập tên sách:");
+let category = prompt("Nhập thể loại sách (Khoa học, Lịch sử, Văn học, Truyện):");
+let status = prompt("Tình trạng sách (có sẵn / đã mượn):");
+
+// Chuẩn hóa dữ liệu (tránh lỗi do nhập hoa/thường)
+category = category.toLowerCase();
+status = status.toLowerCase();
+
+// Kiểm tra thể loại và tình trạng sách
+if (category === "khoa học" || category === "lịch sử") {
+    if (status === "có sẵn") {
+        console.log("Sách này có sẵn trong thư viện");
+    } else {
+        console.log("Sách đã được mượn");
+    }
+} else if (category === "văn học" || category === "truyện") {
+    console.log("Sách này có thể đọc giải trí");
+} else {
+    console.log("Thể loại sách không hợp lệ");
+}
+
+
+   </script> 
+</body>
+</html>

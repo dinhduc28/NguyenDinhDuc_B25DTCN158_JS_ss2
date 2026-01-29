@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//         Khai báo các biến để lưu trữ thông tin về sách, bao gồm: tên sách, trạng thái sách (có sẵn hay đã mượn), và năm xuất bản.
+// Lấy dữ liệu từ người dùng về thông tin sách thông qua phương thức prompt().
+// Kiểm tra các điều kiện để đưa ra thông báo:
+// Nếu sách có trạng thái là "có sẵn" và được xuất bản trong vòng 5 năm qua, in ra "Sách này mới và có sẵn để mượn".
+// Nếu sách có trạng thái là "đã mượn" và xuất bản trong vòng 10 năm qua, in ra "Sách này đã mượn nhưng khá mới, có thể mượn lại sau".
+// Nếu sách có trạng thái là "đã mượn" và xuất bản lâu hơn 10 năm, in ra "Sách này đã mượn và khá cũ".
+// Nếu sách có trạng thái là "có sẵn" và xuất bản lâu hơn 5 năm, in ra "Sách này có sẵn nhưng đã lâu năm".
+
+let nameBook=prompt("Nhập tên sách: ");
+let status=prompt("Trạng thái (có sẵn  or đã mượn): ");
+let yearRoy=Number(prompt("năm xuất bản "));
+
+console.log("Tên sách: ",nameBook);
+console.log("Trạng thái ",status);
+console.log("Năm xuất bản: ",yearRoy);
+
+let currentYear = new Date().getFullYear();// lấy năm hiện tại 
+status = status.trim().toLowerCase();
+
+
+let year= currentYear - yearRoy;
+
+if(year<=5 && status=== "có sẵn" ){
+    console.log("Sách này mới và có sẵn để mượn"); 
+    
+}else if(year>5 && status=== "có sẵn"){
+    console.log("Sách này có sẵn nhưng đã lâu năm");
+    
+}else if(year<=10 && status=== "đã mượn"){
+    console.log("Sách này đã mượn nhưng khá mới, có thể mượn lại sau");
+    
+}else if (year>10 && status=== "đã mượn"){
+    console.log("Sách này đã mượn và khá cũ");
+    
+}else{
+    console.log("ko hợp lệ");
+    
+}
+
+
+
+    </script>
+</body>
+</html>

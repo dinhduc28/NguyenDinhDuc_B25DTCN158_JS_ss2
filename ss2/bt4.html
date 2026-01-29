@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+//         Khai báo các biến để lưu trữ thông tin về sách mượn, bao gồm: tên sách, tên người mượn, mức độ yêu thích (một giá trị từ 1 đến 5, với 1 là ít thích nhất và 5 là rất thích).
+// Lấy dữ liệu từ người dùng về thông tin sách mượn thông qua phương thức prompt().
+// Kiểm tra các điều kiện để xác định mức độ yêu thích của người mượn và in thông báo thích hợp:
+// Nếu mức độ yêu thích là 5 hoặc 4, in ra "Đây là cuốn sách yêu thích của bạn, hãy đọc ngay!".
+// Nếu mức độ yêu thích là 3, in ra "Sách này khá ổn, có thể mượn".
+// Nếu mức độ yêu thích là 2 hoặc 1, in ra "Sách này bạn có thể cân nhắc mượn lại sau".
+let nameBook=prompt("Nhập tên sách");
+let namePepole=prompt("Nhập tên người mượn");
+let level=prompt("Nhập một số từ 1 đến 5: ");
+
+console.log("Tên sách là: ",nameBook);
+console.log("Tên người mượn là:",namePepole);
+console.log("mức độ yêu thích: ",level);
+ if(level===2 || level===1){
+    console.log("Sách này bạn có thể cân nhắc mượn lại sau");
+    
+ }else if(level===3){
+    console.log("Sách này khá ổn, có thể mượn");
+    
+ }else if (level===4 || level===5){
+    console.log("Đây là cuốn sách yêu thích của bạn, hãy đọc ngay!");
+    
+ }else{
+    console.log("giá trị không hợp lệ");
+    
+ }
+
+
+
+    </script>
+</body>
+</html>
